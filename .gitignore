@@ -1,0 +1,8 @@
+# Environment files
+form.env
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
